@@ -1,10 +1,10 @@
 # Don't Forget!
 
+![Don't Forget!](https://wiki.3deathsaves.com/dont-forget/banner.png)
+
 A to-do list that lives in Foundry's player list.
 
 Jot down plot hooks, character goals, or rules you keep meaning to look up, then tick them off as you play. Each player's list stays private, and the GM sees everyone's.
-
-![Don't Forget! Hero](https://wiki.3deathsaves.com/dont-forget/hero.png)
 
 ![GitHub release](https://img.shields.io/github/v/release/Sayshal/dont-forget?style=for-the-badge)
 ![GitHub Downloads (specific asset, all releases)](<https://img.shields.io/github/downloads/Sayshal/dont-forget/module.zip?style=for-the-badge&logo=foundryvirtualtabletop&logoColor=white&logoSize=auto&label=Downloads%20(Total)&color=ff144f>)
@@ -16,6 +16,8 @@ Jot down plot hooks, character goals, or rules you keep meaning to look up, then
 **[Read the Wiki](https://wiki.3deathsaves.com/dont-forget/)** for guides, the settings reference, and the API.
 
 ---
+
+![Don't Forget! Hero](https://wiki.3deathsaves.com/dont-forget/hero.png)
 
 ## What You Get
 
